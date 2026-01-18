@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prestige University</title>
+  <style>
+    body { margin:0; font-family:Arial, sans-serif; background:#f4f6f9; }
+    header { background:#0b3c5d; padding:15px 30px; color:#fff; }
+    nav { display:flex; justify-content:space-between; align-items:center; }
+    nav a { color:#fff; margin-left:15px; text-decoration:none; font-weight:bold; }
+    .hero { background:url('./campus\ image.jpeg.jpg') center/cover no-repeat; height:80vh; color:#fff; display:flex; align-items:center; justify-content:center; text-align:center; }
+    .hero h1 { font-size:48px; }
+    section { padding:60px 30px; max-width:1200px; margin:auto; }
+    h2 { color:#0b3c5d; text-align:center; margin-bottom:40px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+    .card img { width:100%; height:200px; object-fit:cover; }
+    .card div { padding:20px; }
+    .login { max-width:400px; margin:40px auto; background:#fff; padding:30px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+    .login input, .login button { width:100%; padding:10px; margin:10px 0; }
+    .login button { background:#0b3c5d; color:#fff; border:none; cursor:pointer; }
+    footer { background:#0b3c5d; color:#fff; text-align:center; padding:20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Prestige University</h1>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#sports">Sports</a>
+      <a href="#admission">Admission</a>
+      <a href="#login">Login</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Welcome to Prestige University</h1>
+    <p>Excellence in Learning, Research & Innovation</p>
+  </div>
+</section>
+
+<section id="facilities">
+  <h2>Campus Facilities</h2>
+  <div class="grid">
+    <div class="card"><img src="./library.jpg"><div><h3>Library</h3><p>Modern library with digital and physical resources.</p></div></div>
+    <div class="card"><img src="./classroom image.jpg"><div><h3>Classrooms</h3><p>Smart classrooms with modern learning tools.</p></div></div>
+    <div class="card"><img src="./Admission block.jpg"><div><h3>Senate Building</h3><p>Administrative and academic decision centre.</p></div></div>
+    <div class="card"><img src="./eatery.jpg"><div><h3>Eatery</h3><p>Healthy and affordable meals for students.</p></div></div>
+  </div>
+</section>
+
+<section id="sports">
+  <h2>Sports & Recreation</h2>
+  <div class="grid">
+    <div class="card"><img src="chris-weiher-u8UzorA0XH8-unsplash.jpg"><div><h3>Basketball Court</h3><p>Standard outdoor basketball court.</p></div></div>
+    <div class="card"><img src="./markus-spiske-KWQ2kQtxiKE-unsplash.jpg"><div><h3>Football Field</h3><p>Well-maintained football pitch.</p></div></div>
+    <div class="card"><img src="./baseball stadium.jpg"><div><h3>Baseball Court</h3><p>Outdoor Baseball recreation area.</p></div></div>
+  </div>
+</section>
+
+<section id="admission">
+  <h2>Online Admission Form</h2>
+  <div class="login">
+    <input type="text" placeholder="Full Name" />
+    <input type="email" placeholder="Email" />
+    <input type="tel" placeholder="Phone Number" />
+    <input type="text" placeholder="Course Applying For" />
+    <button>Submit Application</button>
+  </div>
+</section>
+
+<section id="login">
+  <h2>Student Login</h2>
+  <div class="login">
+    <input type="text" placeholder="Username" />
+    <input type="password" placeholder="Password" />
+    <button>Login</button>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Prestige University. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
